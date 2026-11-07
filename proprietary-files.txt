@@ -1,8 +1,6 @@
 # All blobs are from A145FXXSEDZF2 unless pinned
 
 # ADSP / Audio
-vendor/bin/hw/android.hardware.audio.service
-vendor/etc/init/android.hardware.audio.service.rc:vendor/etc/init/android.hardware.audio.service.samsung.rc
 vendor/bin/hw/secaudiohalaidl
 vendor/bin/main_abox
 vendor/etc/a2dpsink_audio_policy_configuration.xml
@@ -31,7 +29,6 @@ vendor/etc/situation_audio_policy_volumes_sec.xml
 vendor/etc/SoundBoosterParam.txt
 vendor/etc/usb_audio_policy_configuration.xml
 vendor/etc/vintf/manifest/secaudiohalaidl_manifest.xml
-vendor/etc/vintf/manifest/seh_bluetooth_audio.xml
 vendor/firmware/abox_tplg.bin
 vendor/firmware/abox_tplg.conf
 vendor/firmware/AP_AUDIO_SLSI.bin
