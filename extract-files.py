@@ -61,13 +61,6 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('(?m)^ +interface vendor\\.samsung\\.hardware\\.bluetooth@2\\.0::ISehBluetooth default\\n', ''),
     'vendor/etc/init/android.hardware.security.keymint-service.samsung.rc': blob_fixup()
         .regex_replace('(?m)keymint-service$', 'keymint-service.samsung'),
-    'vendor/etc/init/android.hardware.wifi-service.samsung.rc': blob_fixup()
-        .regex_replace('(?m)wifi-service$', 'wifi-service.samsung'),
-    'vendor/etc/init/android.hardware.wifi.supplicant-service.samsung.rc': blob_fixup()
-        .regex_replace('hw/wpa_supplicant ', 'hw/wpa_supplicant.samsung ')
-        .regex_replace('(?m)^(\t*)#\\s*user wifi', r'\1user wifi')
-        .regex_replace('(?m)^(\t*)#\\s*group wifi inet keystore', r'\1group wifi inet keystore\n\1capabilities NET_RAW NET_ADMIN')
-        .regex_replace('(?m)^(\t*)user root', r'#\1user root'),
     # drop the error level log for every netlink message
     'vendor/lib64/libsec-ril.so': blob_fixup()
         .binary_regex_replace(b'\xe3\x03\x14\xaa\xe4\x03\x15\xaa\xc2\x40\x04\x94\x61\x0b\x40\x79', b'\xe3\x03\x14\xaa\xe4\x03\x15\xaa\x1f\x20\x03\xd5\x61\x0b\x40\x79'),
