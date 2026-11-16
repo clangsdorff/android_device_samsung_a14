@@ -59,6 +59,9 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
     'vendor/etc/init/android.hardware.security.keymint-service.samsung.rc': blob_fixup()
         .regex_replace('(?m)keymint-service$', 'keymint-service.samsung'),
+    # the camera hal never restores emstune if it dies with a session open
+    'vendor/etc/init/vendor.samsung.hardware.camera.provider-service_64.rc': blob_fixup()
+        .regex_replace('(?m)^(    task_profiles .*)$', '\\1\n    onrestart write /sys/devices/platform/ems/emstune/req_mode 0'),
     # drop the error level log for every netlink message
     'vendor/lib64/libsec-ril.so': blob_fixup()
         .binary_regex_replace(b'\xe3\x03\x14\xaa\xe4\x03\x15\xaa\xc2\x40\x04\x94\x61\x0b\x40\x79', b'\xe3\x03\x14\xaa\xe4\x03\x15\xaa\x1f\x20\x03\xd5\x61\x0b\x40\x79'),
