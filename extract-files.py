@@ -21,6 +21,8 @@ from extract_utils.main import (
 namespace_imports = [
     'device/samsung/s5e3830-common',
     'hardware/samsung',
+    'hardware/samsung_slsi-linaro/exynos',
+    'hardware/samsung_slsi-linaro/graphics',
 ]
 
 blob_fixups: blob_fixups_user_type = {
@@ -91,6 +93,32 @@ blob_fixups: blob_fixups_user_type = {
     # skip the verify callback logging that reads the X509 struct layout directly
     'vendor/bin/hw/gpsd': blob_fixup()
         .binary_regex_replace(b'\x88\x02\x40\xf9\x76\x03\x40\xf9\x00\x01\x40\xf9', b'\x2b\x00\x00\x14\x76\x03\x40\xf9\x00\x01\x40\xf9'),
+    (
+        'vendor/lib/libExynosC2H263Dec.so', 'vendor/lib/libExynosC2H263Enc.so',
+        'vendor/lib/libExynosC2H264Dec.so', 'vendor/lib/libExynosC2H264Enc.so',
+        'vendor/lib/libExynosC2HevcDec.so', 'vendor/lib/libExynosC2HevcEnc.so',
+        'vendor/lib/libExynosC2Mpeg4Dec.so', 'vendor/lib/libExynosC2Mpeg4Enc.so',
+        'vendor/lib/libExynosC2Vp8Dec.so', 'vendor/lib/libExynosC2Vp8Enc.so',
+        'vendor/lib64/libExynosC2H263Dec.so', 'vendor/lib64/libExynosC2H263Enc.so',
+        'vendor/lib64/libExynosC2H264Dec.so', 'vendor/lib64/libExynosC2H264Enc.so',
+        'vendor/lib64/libExynosC2HevcDec.so', 'vendor/lib64/libExynosC2HevcEnc.so',
+        'vendor/lib64/libExynosC2Mpeg4Dec.so', 'vendor/lib64/libExynosC2Mpeg4Enc.so',
+        'vendor/lib64/libExynosC2Vp8Dec.so', 'vendor/lib64/libExynosC2Vp8Enc.so',
+    ): blob_fixup()
+        .replace_needed('libexynosv4l2.so', 'libexynosv4l2_sec.so'),
+    ('vendor/lib/libexynosv4l2_sec.so', 'vendor/lib64/libexynosv4l2_sec.so', 'vendor/lib64/libexynoscamera_tdnr_plugin.so'): blob_fixup()
+        .replace_needed('libexynosutils.so', 'libexynosutils_sec.so'),
+    'vendor/lib64/libcsc_sec.so': blob_fixup()
+        .replace_needed('libexynosscaler.so', 'libexynosscaler_sec.so'),
+    'vendor/lib64/libexynoscamera3.so': blob_fixup()
+        .replace_needed('libcsc.so', 'libcsc_sec.so')
+        .replace_needed('libexynosutils.so', 'libexynosutils_sec.so')
+        .replace_needed('libexynosv4l2.so', 'libexynosv4l2_sec.so')
+        .replace_needed('libhwjpeg.so', 'libhwjpeg_sec.so'),
+    'vendor/lib64/hw/camera.s5e3830.so': blob_fixup()
+        .replace_needed('libhwjpeg.so', 'libhwjpeg_sec.so'),
+    'vendor/lib64/libscaler_hw.unifunc.so': blob_fixup()
+        .replace_needed('libcsc.so', 'libcsc_sec.so'),
 }  # fmt: skip
 
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
@@ -106,6 +134,11 @@ lib_fixups: lib_fixups_user_type = {
     (
         'libalsautils',
         'libaudioroute',
+        'libcsc',
+        'libexynosscaler',
+        'libexynosutils',
+        'libexynosv4l2',
+        'libhwjpeg',
         'libsensorndkbridge',
         'libtinyalsa',
     ): lib_fixup_sec_suffix,
