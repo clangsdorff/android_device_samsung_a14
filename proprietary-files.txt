@@ -154,8 +154,6 @@ vendor/bin/hw/vendor.samsung.hardware.security.widevine.keyprov-service
 vendor/bin/wvkprov
 vendor/etc/init/vendor.samsung.hardware.security.widevine.keyprov-service.rc
 vendor/etc/vintf/manifest/vendor.samsung.hardware.security.widevine.keyprov-service.xml
-vendor/lib/libdrmresource.so
-vendor/lib64/libdrmresource.so
 vendor/lib64/vendor.samsung.hardware.security.widevine.keyprov-V1-ndk.so
 
 # Fingerprint
@@ -174,37 +172,18 @@ vendor/lib64/hw/android.hardware.gnss@2.1-impl.so;MODULE_SUFFIX=_stock;FIX_SONAM
 vendor/lib64/libwrappergps.so
 
 # Graphics / Mali
-vendor/bin/hw/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service
-vendor/etc/init/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service.rc
-vendor/lib/android.hardware.graphics.extension.composer3-V2-ndk.so
 vendor/lib/egl/libGLES_mali.so
-vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl.so;MODULE_SUFFIX=_stock
-vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl.so;MODULE_SUFFIX=_stock
-vendor/lib/hw/hwcomposer.s5e3830.so
 vendor/lib/hw/vulkan.mali.so
-vendor/lib/libacryl.so
-vendor/lib/libexynosdisplay.so
-vendor/lib/libExynosHWCService.so
-vendor/lib/libexynosutils.so
-vendor/lib/libexynosv4l2.so
-vendor/lib/libion_exynos.so
+vendor/lib/libexynosutils.so:vendor/lib/libexynosutils_sec.so;FIX_SONAME
+vendor/lib/libexynosv4l2.so:vendor/lib/libexynosv4l2_sec.so;FIX_SONAME
 vendor/lib/libOpenCL.so;MODULE_SUFFIX=_stock
-vendor/lib64/android.hardware.graphics.extension.composer3-V2-ndk.so
 vendor/lib64/egl/libGLES_mali.so
-vendor/lib64/hw/android.hardware.graphics.allocator@4.0-impl.so;MODULE_SUFFIX=_stock
-vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl.so;MODULE_SUFFIX=_stock
-vendor/lib64/hw/hwcomposer.s5e3830.so
 vendor/lib64/hw/vulkan.mali.so
-vendor/lib64/libacryl.so
-vendor/lib64/libexynosdisplay.so
-vendor/lib64/libExynosHWCService.so
-vendor/lib64/libexynosscaler.so
-vendor/lib64/libexynosutils.so
-vendor/lib64/libexynosv4l2.so
+vendor/lib64/libexynosscaler.so:vendor/lib64/libexynosscaler_sec.so;FIX_SONAME
+vendor/lib64/libexynosutils.so:vendor/lib64/libexynosutils_sec.so;FIX_SONAME
+vendor/lib64/libexynosv4l2.so:vendor/lib64/libexynosv4l2_sec.so;FIX_SONAME
 vendor/lib64/libgpudataproducer.so
-vendor/lib64/libion_exynos.so
 vendor/lib64/libOpenCL.so;MODULE_SUFFIX=_stock
-vendor/lib64/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0.so
 
 # Keymint / Gatekeeper / TEE
 vendor/bin/hw/android.hardware.security.keymint-service:vendor/bin/hw/android.hardware.security.keymint-service.samsung
@@ -293,14 +272,9 @@ vendor/etc/ueventd.rc
 vendor/firmware/abov/a96t396_a14_main.bin
 vendor/firmware/MCD_NACHO_slog.bin
 vendor/firmware/os.checked.bin
-vendor/lib/arm.graphics-V1-ndk.so
 vendor/lib/lib_SamsungRec_07010.so
 vendor/lib/libdisplayaiqe.so
-vendor/lib/libdisplaycolor_default.so
-vendor/lib/libdisplaycolorwrapper.so
-vendor/lib/libexynosgraphicbuffer.so
 vendor/lib/libfloatingfeature.so
-vendor/lib/libhdrwrapper.so
 vendor/lib/libmpbase.so
 vendor/lib/libphotohdr.so
 vendor/lib/librecordalive.so
@@ -308,24 +282,19 @@ vendor/lib/libsavscmn.so
 vendor/lib/libsavsvc.so
 vendor/lib/libsecnativefeature.so
 vendor/lib/libsimba.media.samsung.so
-vendor/lib64/arm.graphics-V1-ndk.so
 vendor/lib64/lib_samsung_profiler.so
-vendor/lib64/libcsc.so
+vendor/lib64/libcsc.so:vendor/lib64/libcsc_sec.so;FIX_SONAME
 vendor/lib64/libdisplayaiqe.so
-vendor/lib64/libdisplaycolor_default.so
-vendor/lib64/libdisplaycolorwrapper.so
 vendor/lib64/libdlrmsc.so
 vendor/lib64/libdualcam_refocus_image.so
 vendor/lib64/libdualcam_refocus_video.so
-vendor/lib64/libexynosgraphicbuffer.so
 vendor/lib64/libfloatingfeature.so
 vendor/lib64/libfocuspeaking.so
 vendor/lib64/libfocuspeaking.uniplugin@1.0.so
 vendor/lib64/libformatConverter.unifunc.so
 vendor/lib64/libgf_in_system_lib.so
-vendor/lib64/libhdrwrapper.so
 vendor/lib64/libhigh_dynamic_range_bokeh.so
-vendor/lib64/libhwjpeg.so
+vendor/lib64/libhwjpeg.so:vendor/lib64/libhwjpeg_sec.so;FIX_SONAME
 vendor/lib64/libimgproc_sw.unifunc@common.so
 vendor/lib64/liblivefocus_preview_engine.so
 vendor/lib64/liblivefocus_preview_interface.so
