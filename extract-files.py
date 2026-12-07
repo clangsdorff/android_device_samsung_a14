@@ -105,7 +105,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libExynosC2Mpeg4Dec.so', 'vendor/lib64/libExynosC2Mpeg4Enc.so',
         'vendor/lib64/libExynosC2Vp8Dec.so', 'vendor/lib64/libExynosC2Vp8Enc.so',
     ): blob_fixup()
-        .replace_needed('libexynosv4l2.so', 'libexynosv4l2_sec.so'),
+        .replace_needed('libexynosv4l2.so', 'libexynosv4l2_sec.so')
+        .add_needed('libexynosgraphicbuffer_shim.so'),
     ('vendor/lib/libexynosv4l2_sec.so', 'vendor/lib64/libexynosv4l2_sec.so', 'vendor/lib64/libexynoscamera_tdnr_plugin.so'): blob_fixup()
         .replace_needed('libexynosutils.so', 'libexynosutils_sec.so'),
     'vendor/lib64/libcsc_sec.so': blob_fixup()
