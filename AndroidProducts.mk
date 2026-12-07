@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_a14.mk
+    $(LOCAL_DIR)/custom_a14.mk
