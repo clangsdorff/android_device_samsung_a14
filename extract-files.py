@@ -32,15 +32,13 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib/libaboxdump.so': blob_fixup()
         .replace_needed('libaudioroute.so', 'libaudioroute_sec.so')
         .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
-    'vendor/lib/libalsautils_sec.so': blob_fixup()
-        .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
     'vendor/lib/lib_SoundAlive_play_plus_ver400.so': blob_fixup()
         .add_needed('liblog.so'),
     'vendor/lib/libaudioparamupdate.so': blob_fixup()
         .replace_needed('libaudioroute.so', 'libaudioroute_sec.so')
         .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
     'vendor/lib/libaudioproxy.so': blob_fixup()
-        .replace_needed('libalsautils.so', 'libalsautils_sec.so')
+        .remove_needed('libalsautils.so')
         .replace_needed('libaudioroute.so', 'libaudioroute_sec.so')
         .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
     'vendor/lib/libaudioroute_sec.so': blob_fixup()
@@ -52,8 +50,6 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libcodec2_soft_eac3dec.so': blob_fixup()
         .replace_needed('libcodec2_soft_common.so', 'libcodec2_soft_common_sec.so'),
     'vendor/lib/soundfx/libaudioeffectoffload.so': blob_fixup()
-        .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
-    'vendor/lib64/libalsautils_sec.so': blob_fixup()
         .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
     'vendor/lib64/libsensorlistener.so': blob_fixup()
         .replace_needed('libsensorndkbridge.so', 'libsensorndkbridge_sec.so'),
@@ -105,21 +101,18 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libExynosC2Mpeg4Dec.so', 'vendor/lib64/libExynosC2Mpeg4Enc.so',
         'vendor/lib64/libExynosC2Vp8Dec.so', 'vendor/lib64/libExynosC2Vp8Enc.so',
     ): blob_fixup()
-        .replace_needed('libexynosv4l2.so', 'libexynosv4l2_sec.so')
         .add_needed('libexynosgraphicbuffer_shim.so'),
-    ('vendor/lib/libexynosv4l2_sec.so', 'vendor/lib64/libexynosv4l2_sec.so', 'vendor/lib64/libexynoscamera_tdnr_plugin.so'): blob_fixup()
-        .replace_needed('libexynosutils.so', 'libexynosutils_sec.so'),
     'vendor/lib64/libcsc_sec.so': blob_fixup()
         .replace_needed('libexynosscaler.so', 'libexynosscaler_sec.so'),
     'vendor/lib64/libexynoscamera3.so': blob_fixup()
         .replace_needed('libcsc.so', 'libcsc_sec.so')
-        .replace_needed('libexynosutils.so', 'libexynosutils_sec.so')
-        .replace_needed('libexynosv4l2.so', 'libexynosv4l2_sec.so')
         .replace_needed('libhwjpeg.so', 'libhwjpeg_sec.so'),
     'vendor/lib64/hw/camera.s5e3830.so': blob_fixup()
         .replace_needed('libhwjpeg.so', 'libhwjpeg_sec.so'),
     'vendor/lib64/libscaler_hw.unifunc.so': blob_fixup()
         .replace_needed('libcsc.so', 'libcsc_sec.so'),
+    ('vendor/bin/tzdaemon', 'vendor/bin/tzts_daemon'): blob_fixup()
+        .replace_needed('libuuid.so', 'libext2_uuid.so'),
 }  # fmt: skip
 
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
@@ -133,19 +126,15 @@ def lib_fixup_sec_suffix(lib: str, partition: str, *args, **kwargs):
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     (
-        'libalsautils',
         'libaudioroute',
         'libcsc',
         'libexynosscaler',
-        'libexynosutils',
-        'libexynosv4l2',
         'libhwjpeg',
         'libsensorndkbridge',
         'libtinyalsa',
     ): lib_fixup_sec_suffix,
     (
         'libomp',
-        'libuuid',
     ): lib_fixup_vendor_suffix,
 }
 
