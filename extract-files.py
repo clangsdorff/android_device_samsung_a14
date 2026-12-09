@@ -89,19 +89,6 @@ blob_fixups: blob_fixups_user_type = {
     # skip the verify callback logging that reads the X509 struct layout directly
     'vendor/bin/hw/gpsd': blob_fixup()
         .binary_regex_replace(b'\x88\x02\x40\xf9\x76\x03\x40\xf9\x00\x01\x40\xf9', b'\x2b\x00\x00\x14\x76\x03\x40\xf9\x00\x01\x40\xf9'),
-    (
-        'vendor/lib/libExynosC2H263Dec.so', 'vendor/lib/libExynosC2H263Enc.so',
-        'vendor/lib/libExynosC2H264Dec.so', 'vendor/lib/libExynosC2H264Enc.so',
-        'vendor/lib/libExynosC2HevcDec.so', 'vendor/lib/libExynosC2HevcEnc.so',
-        'vendor/lib/libExynosC2Mpeg4Dec.so', 'vendor/lib/libExynosC2Mpeg4Enc.so',
-        'vendor/lib/libExynosC2Vp8Dec.so', 'vendor/lib/libExynosC2Vp8Enc.so',
-        'vendor/lib64/libExynosC2H263Dec.so', 'vendor/lib64/libExynosC2H263Enc.so',
-        'vendor/lib64/libExynosC2H264Dec.so', 'vendor/lib64/libExynosC2H264Enc.so',
-        'vendor/lib64/libExynosC2HevcDec.so', 'vendor/lib64/libExynosC2HevcEnc.so',
-        'vendor/lib64/libExynosC2Mpeg4Dec.so', 'vendor/lib64/libExynosC2Mpeg4Enc.so',
-        'vendor/lib64/libExynosC2Vp8Dec.so', 'vendor/lib64/libExynosC2Vp8Enc.so',
-    ): blob_fixup()
-        .add_needed('libexynosgraphicbuffer_shim.so'),
     'vendor/lib64/libcsc_sec.so': blob_fixup()
         .replace_needed('libexynosscaler.so', 'libexynosscaler_sec.so'),
     'vendor/lib64/libexynoscamera3.so': blob_fixup()
