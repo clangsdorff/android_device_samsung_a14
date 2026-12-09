@@ -34,7 +34,6 @@ vendor/firmware/SetMultiCalInfo.bin
 vendor/firmware/SoundBoosterParam.bin
 vendor/firmware/txse1.bin
 vendor/firmware/txse2.bin
-vendor/lib/hw/android.hardware.soundtrigger@2.0-impl.so
 vendor/lib/hw/audio.primary.default.so
 vendor/lib/hw/audio.primary.s5e3830.so
 vendor/lib/lib_SoundAlive_AlbumArt_ver105.so
@@ -174,15 +173,10 @@ vendor/lib64/libwrappergps.so
 # Graphics / Mali
 vendor/lib/egl/libGLES_mali.so
 vendor/lib/hw/vulkan.mali.so
-vendor/lib/libexynosutils.so:vendor/lib/libexynosutils_sec.so;FIX_SONAME
-vendor/lib/libexynosv4l2.so:vendor/lib/libexynosv4l2_sec.so;FIX_SONAME
 vendor/lib/libOpenCL.so;MODULE_SUFFIX=_stock
 vendor/lib64/egl/libGLES_mali.so
 vendor/lib64/hw/vulkan.mali.so
 vendor/lib64/libexynosscaler.so:vendor/lib64/libexynosscaler_sec.so;FIX_SONAME
-vendor/lib64/libexynosutils.so:vendor/lib64/libexynosutils_sec.so;FIX_SONAME
-vendor/lib64/libexynosv4l2.so:vendor/lib64/libexynosv4l2_sec.so;FIX_SONAME
-vendor/lib64/libgpudataproducer.so
 vendor/lib64/libOpenCL.so;MODULE_SUFFIX=_stock
 
 # Keymint / Gatekeeper / TEE
@@ -314,7 +308,6 @@ vendor/lib64/libsimba.media.samsung.so
 vendor/lib64/libskhynix_q2b_5022Q_shared.so
 vendor/lib64/libuniapi.so
 vendor/lib64/libuniplugin.so
-vendor/lib64/libuuid.so;MODULE_SUFFIX=_vendor
 vendor/lib64/libVendorSemDataProps.so
 vendor/lib64/libVendorSemTelephonyProps.so
 vendor/lib64/libvideobeauty_interface.so
@@ -330,11 +323,9 @@ vendor/lib64/nfc_nci_sec.so
 vendor/lib64/vendor.samsung.hardware.nfc_aidl-V1-ndk.so
 
 # Samsung variants of AOSP libraries
-vendor/lib/libalsautils.so:vendor/lib/libalsautils_sec.so;FIX_SONAME
 vendor/lib/libaudioroute.so:vendor/lib/libaudioroute_sec.so;FIX_SONAME
 vendor/lib/libsensorndkbridge.so:vendor/lib/libsensorndkbridge_sec.so;FIX_SONAME
 vendor/lib/libtinyalsa.so:vendor/lib/libtinyalsa_sec.so;FIX_SONAME
-vendor/lib64/libalsautils.so:vendor/lib64/libalsautils_sec.so;FIX_SONAME
 vendor/lib64/libcodec2_soft_common.so:vendor/lib64/libcodec2_soft_common_sec.so;FIX_SONAME
 vendor/lib64/libomp.so;MODULE_SUFFIX=_vendor
 vendor/lib64/libsensorndkbridge.so:vendor/lib64/libsensorndkbridge_sec.so;FIX_SONAME
@@ -444,7 +435,6 @@ vendor/lib64/libsensorlistener.so
 vendor/lib64/libsfp_sensor.so
 vendor/lib64/libsynaFpSensorTestNwd.so
 vendor/lib64/sensors.grip.so
-vendor/lib64/sensors.inputvirtual.so
 vendor/lib64/sensors.sensorhub.so
 
 # Touchscreen firmware
