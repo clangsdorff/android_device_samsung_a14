@@ -1,4 +1,4 @@
-# All blobs are from A145FXXSEDZF2 unless pinned
+# All blobs are from A145FXXSGDZK1 unless pinned
 
 # ADSP / Audio
 vendor/bin/hw/secaudiohalaidl
