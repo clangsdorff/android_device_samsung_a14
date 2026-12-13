@@ -35,17 +35,9 @@ vendor/firmware/SoundBoosterParam.bin
 vendor/firmware/txse1.bin
 vendor/firmware/txse2.bin
 vendor/lib/hw/audio.primary.default.so
-vendor/lib/hw/audio.primary.s5e3830.so
 vendor/lib/lib_SoundAlive_AlbumArt_ver105.so
 vendor/lib/lib_SoundAlive_play_plus_ver400.so
-vendor/lib/lib_SoundAlive_SRC384_ver320.so
 vendor/lib/lib_SoundBooster_ver1100.so
-vendor/lib/lib_soundaliveresampler.so
-vendor/lib/libaboxdump.so
-vendor/lib/libaudio-ril.so
-vendor/lib/libaudioparamupdate.so
-vendor/lib/libaudioproxy.so
-vendor/lib/liblastaboxmsg.so
 vendor/lib/libprofileparamstorage.so
 vendor/lib/libsecaudiocoreutils.so
 vendor/lib/libsecaudioinfo.so
@@ -240,12 +232,10 @@ vendor/etc/ueventd.rc
 vendor/firmware/abov/a96t396_a14_main.bin
 vendor/firmware/MCD_NACHO_slog.bin
 vendor/firmware/os.checked.bin
-vendor/lib/lib_SamsungRec_07010.so
 vendor/lib/libdisplayaiqe.so
 vendor/lib/libfloatingfeature.so
 vendor/lib/libmpbase.so
 vendor/lib/libphotohdr.so
-vendor/lib/librecordalive.so
 vendor/lib/libsavscmn.so
 vendor/lib/libsavsvc.so
 vendor/lib/libsecnativefeature.so
@@ -297,7 +287,6 @@ vendor/lib64/nfc_nci_sec.so
 vendor/lib64/vendor.samsung.hardware.nfc_aidl-V1-ndk.so
 
 # Samsung variants of AOSP libraries
-vendor/lib/libaudioroute.so:vendor/lib/libaudioroute_sec.so;FIX_SONAME
 vendor/lib/libsensorndkbridge.so:vendor/lib/libsensorndkbridge_sec.so;FIX_SONAME
 vendor/lib/libtinyalsa.so:vendor/lib/libtinyalsa_sec.so;FIX_SONAME
 vendor/lib64/libcodec2_soft_common.so:vendor/lib64/libcodec2_soft_common_sec.so;FIX_SONAME
@@ -339,7 +328,6 @@ vendor/lib64/vendor.samsung.hardware.radio.sim-V1-ndk.so
 # Sensors
 vendor/etc/init/init.sensorhub.rc
 vendor/etc/sensors/hals.conf
-vendor/lib/libSamsungPostProcessConvertor.so
 vendor/lib64/libqfp_sensortest.so
 vendor/lib64/libsensorlistener.so
 vendor/lib64/libsfp_sensor.so

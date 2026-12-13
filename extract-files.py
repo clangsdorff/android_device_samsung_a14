@@ -28,21 +28,6 @@ namespace_imports = [
 blob_fixups: blob_fixups_user_type = {
     'vendor/lib/lib_SoundAlive_play_plus_ver400.so': blob_fixup()
         .add_needed('liblog.so'),
-    'vendor/lib/hw/audio.primary.s5e3830.so': blob_fixup()
-        .replace_needed('libaudioroute.so', 'libaudioroute_sec.so')
-        .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
-    'vendor/lib/libaboxdump.so': blob_fixup()
-        .replace_needed('libaudioroute.so', 'libaudioroute_sec.so')
-        .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
-    'vendor/lib/libaudioparamupdate.so': blob_fixup()
-        .replace_needed('libaudioroute.so', 'libaudioroute_sec.so')
-        .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
-    'vendor/lib/libaudioproxy.so': blob_fixup()
-        .remove_needed('libalsautils.so')
-        .replace_needed('libaudioroute.so', 'libaudioroute_sec.so')
-        .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
-    'vendor/lib/libaudioroute_sec.so': blob_fixup()
-        .replace_needed('libtinyalsa.so', 'libtinyalsa_sec.so'),
     'vendor/lib/libsensorlistener.so': blob_fixup()
         .replace_needed('libsensorndkbridge.so', 'libsensorndkbridge_sec.so'),
     'vendor/lib64/libcodec2_soft_ac4dec.so': blob_fixup()
