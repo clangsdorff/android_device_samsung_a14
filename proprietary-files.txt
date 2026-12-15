@@ -7,7 +7,6 @@ vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json
 vendor/etc/audio_board_info.xml
 vendor/etc/dolby/dax-default.xml
 vendor/etc/init/secaudiohalaidl.rc
-vendor/etc/mixer_gains.xml
 vendor/etc/mixer_paths.xml
 vendor/etc/SoundBoosterParam.txt
 vendor/etc/vintf/manifest/secaudiohalaidl_manifest.xml
