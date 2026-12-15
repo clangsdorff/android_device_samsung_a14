@@ -5,6 +5,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+import os
+
 from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
@@ -23,6 +25,7 @@ namespace_imports = [
     'hardware/samsung',
     'hardware/samsung_slsi-linaro/exynos',
     'hardware/samsung_slsi-linaro/graphics',
+    'vendor/samsung/s5e3830-common',
 ]
 
 blob_fixups: blob_fixups_user_type = {
@@ -117,5 +120,12 @@ module = ExtractUtilsModule(
 )
 
 if __name__ == '__main__':
-    utils = ExtractUtils.device(module)
+    utils = ExtractUtils.device_with_common(
+        module, 's5e3830-common', module.vendor
+    )
     utils.run()
+    root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
+    for f in ('Android.mk', 'BoardConfigVendor.mk'):
+        p = os.path.join(root, 'vendor/samsung/a14', f)
+        if os.path.isfile(p):
+            os.remove(p)

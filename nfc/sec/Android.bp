@@ -1,6 +1,6 @@
 soong_namespace {
     imports: [
-        "device/samsung/s5e3830-common/nfc",
+        "device/samsung/s5e3830-common/hardware/nfc",
         "vendor/samsung/a14",
     ],
 }

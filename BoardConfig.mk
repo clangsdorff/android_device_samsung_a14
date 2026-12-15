@@ -9,9 +9,6 @@ DEVICE_PATH := device/samsung/a14
 # Inherit from the common tree
 include device/samsung/s5e3830-common/BoardConfigCommon.mk
 
-# Proprietary vendor configuration
-include vendor/samsung/a14/BoardConfigVendor.mk
-
 # Boot image
 BOARD_BOOT_HEADER_VERSION := 4
 BOARD_INIT_BOOT_HEADER_VERSION := 4
