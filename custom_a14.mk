@@ -41,7 +41,7 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, vendor/samsung/a14/a14-vendor.mk)
 
 # Device identifier
-PRODUCT_NAME := lineage_a14
+PRODUCT_NAME := custom_a14
 PRODUCT_DEVICE := a14
 PRODUCT_SYSTEM_DEVICE := a14
 PRODUCT_MODEL := SM-A145F
