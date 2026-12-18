@@ -7,6 +7,17 @@
 
 import common
 
+# SM-A145FB needs the SEA overlays, the dtbo we flash only has the EUR ones
+MODELS = ("SM-A145F", "SM-A145M")
+
+def FullOTA_Assertions(info):
+    OTA_Assertions(info)
+    return
+
+def IncrementalOTA_Assertions(info):
+    OTA_Assertions(info)
+    return
+
 def FullOTA_InstallEnd(info):
     OTA_InstallEnd(info)
     return
@@ -14,6 +25,14 @@ def FullOTA_InstallEnd(info):
 def IncrementalOTA_InstallEnd(info):
     info.input_zip = info.target_zip
     OTA_InstallEnd(info)
+    return
+
+def OTA_Assertions(info):
+    model = 'getprop("ro.boot.em.model")'
+    cond = " || ".join('%s == "%s"' % (model, m) for m in MODELS)
+    info.script.AppendExtra(
+        '%s || abort("E3004: This package does not support your model; '
+        'you have \\"" + %s + "\\".");' % (cond, model))
     return
 
 def AddImage(info, basename, dest):
