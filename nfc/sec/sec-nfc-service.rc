@@ -6,5 +6,5 @@ service nfc_hal_service /vendor/bin/hw/sec.android.hardware.nfc-service
     user nfc
     group nfc net_bt_admin
 
-on property:ro.vendor.nfc.feature.chipname=SLSI
+on boot && property:ro.vendor.nfc.feature.chipname=SLSI
     start nfc_hal_service
