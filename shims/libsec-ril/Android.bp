@@ -1,0 +1,22 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-FileCopyrightText: 2026 Langsdorff
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libsec-ril",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: ["main.cpp"],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-DANDROID_MULTI_SIM",
+        "-DANDROID_SIM_COUNT_2",
+        "-DRIL_SHLIB",
+    ],
+    header_libs: ["ril_headers"],
+    shared_libs: ["liblog"],
+}

@@ -31,6 +31,13 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.sensor.light.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.light.xml
 
+# RIL
+PRODUCT_PACKAGES += \
+    libsec-ril
+
+PRODUCT_SOONG_NAMESPACES += \
+    $(DEVICE_PATH)
+
 # Touchscreen firmware, requested before /vendor is mounted
 PRODUCT_COPY_FILES += \
     $(foreach f,ft8720_a14.bin ft8720_a14_ramtest.bin ili7807_a14.hex nt36672_a14_csot.bin nt36672_a14_csot_mp.bin nt36672_a14_tianma.bin nt36672_a14_tianma_mp.bin,\
