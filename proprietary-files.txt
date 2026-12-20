@@ -1,5 +1,4 @@
 # ADSP / Audio
-vendor/etc/mixer_paths.xml
 vendor/firmware/aw882xx_pid_2055b_acf.bin
 vendor/firmware/SetMultiCalInfo.bin
 

@@ -9,6 +9,10 @@ DEVICE_PATH := device/samsung/a14
 # Inherit from the common tree
 $(call inherit-product, device/samsung/s5e3830-common/common.mk)
 
+# Audio
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/audio/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths.xml
+
 # Fstab
 PRODUCT_PACKAGES += \
     fstab.s5e3830 \
