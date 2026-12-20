@@ -37,7 +37,8 @@ PRODUCT_COPY_FILES += \
 
 # RIL
 PRODUCT_PACKAGES += \
-    libsec-ril
+    libsec-ril \
+    sehradiomanager
 
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)
