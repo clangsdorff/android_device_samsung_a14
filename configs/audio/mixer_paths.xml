@@ -514,24 +514,24 @@
 	<!-- Input stage volume -->
 	<!-- media input volume -->
 	<path name="gain-media-mic">
-		<ctl name="MAIN MIC Gain" value="1" />
-		<ctl name="SUB MIC Gain" value="1" />
-		<ctl name="ADC Left Gain" value="142" />
-		<ctl name="ADC Right Gain" value="142" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-media-2nd-mic">
-		<ctl name="MAIN MIC Gain" value="1" />
-		<ctl name="SUB MIC Gain" value="1" />
-		<ctl name="ADC Left Gain" value="142" />
-		<ctl name="ADC Right Gain" value="142" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-media-dualmic">
-		<ctl name="MAIN MIC Gain" value="1" />
-		<ctl name="SUB MIC Gain" value="1" />
-		<ctl name="ADC Left Gain" value="142" />
-		<ctl name="ADC Right Gain" value="142" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-media-headset-mic">
@@ -541,10 +541,10 @@
 	</path>
 
 	<path name="gain-media-headphone-mic">
-		<ctl name="MAIN MIC Gain" value="1" />
-		<ctl name="SUB MIC Gain" value="1" />
-		<ctl name="ADC Left Gain" value="142" />
-		<ctl name="ADC Right Gain" value="142" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-media-bt-sco-headset-in">
@@ -552,24 +552,24 @@
 
 	<!-- voice recording input volume -->
 	<path name="gain-recording-mic">
-		<ctl name="MAIN MIC Gain" value="0" />
-		<ctl name="SUB MIC Gain" value="0" />
-		<ctl name="ADC Left Gain" value="147" />
-		<ctl name="ADC Right Gain" value="147" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-recording-2nd-mic">
-		<ctl name="MAIN MIC Gain" value="0" />
-		<ctl name="SUB MIC Gain" value="0" />
-		<ctl name="ADC Left Gain" value="147" />
-		<ctl name="ADC Right Gain" value="147" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-recording-dualmic">
-		<ctl name="MAIN MIC Gain" value="0" />
-		<ctl name="SUB MIC Gain" value="0" />
-		<ctl name="ADC Left Gain" value="147" />
-		<ctl name="ADC Right Gain" value="147" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-recording-headset-mic">
@@ -579,10 +579,10 @@
 	</path>
 
 	<path name="gain-recording-headphone-mic">
-		<ctl name="MAIN MIC Gain" value="0" />
-		<ctl name="SUB MIC Gain" value="0" />
-		<ctl name="ADC Left Gain" value="147" />
-		<ctl name="ADC Right Gain" value="147" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-recording-bt-sco-headset-in">
@@ -590,24 +590,24 @@
 
 	<!-- camcorder input volume -->
 	<path name="gain-camcorder-mic">
-		<ctl name="MAIN MIC Gain" value="0" />
-		<ctl name="SUB MIC Gain" value="0" />
-		<ctl name="ADC Left Gain" value="147" />
-		<ctl name="ADC Right Gain" value="147" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-camcorder-2nd-mic">
-		<ctl name="MAIN MIC Gain" value="0" />
-		<ctl name="SUB MIC Gain" value="0" />
-		<ctl name="ADC Left Gain" value="147" />
-		<ctl name="ADC Right Gain" value="147" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-camcorder-dualmic">
-		<ctl name="MAIN MIC Gain" value="0" />
-		<ctl name="SUB MIC Gain" value="0" />
-		<ctl name="ADC Left Gain" value="147" />
-		<ctl name="ADC Right Gain" value="147" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-camcorder-headset-mic">
@@ -617,25 +617,25 @@
 	</path>
 
 	<path name="gain-camcorder-headphone-mic">
-		<ctl name="MAIN MIC Gain" value="0" />
-		<ctl name="SUB MIC Gain" value="0" />
-		<ctl name="ADC Left Gain" value="147" />
-		<ctl name="ADC Right Gain" value="147" />
+		<ctl name="MAIN MIC Gain" value="2" />
+		<ctl name="SUB MIC Gain" value="2" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<!-- recognition input volume -->
 	<path name="gain-recognition-mic">
 		<ctl name="MAIN MIC Gain" value="2" />
 		<ctl name="SUB MIC Gain" value="2" />
-		<ctl name="ADC Left Gain" value="145" />
-		<ctl name="ADC Right Gain" value="145" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-recognition-2nd-mic">
 		<ctl name="MAIN MIC Gain" value="2" />
 		<ctl name="SUB MIC Gain" value="2" />
-		<ctl name="ADC Left Gain" value="145" />
-		<ctl name="ADC Right Gain" value="145" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-recognition-headset-mic">
@@ -647,8 +647,8 @@
 	<path name="gain-recognition-headphone-mic">
 		<ctl name="MAIN MIC Gain" value="2" />
 		<ctl name="SUB MIC Gain" value="2" />
-		<ctl name="ADC Left Gain" value="145" />
-		<ctl name="ADC Right Gain" value="145" />
+		<ctl name="ADC Left Gain" value="179" />
+		<ctl name="ADC Right Gain" value="179" />
 	</path>
 
 	<path name="gain-recognition-bt-sco-headset-in">
