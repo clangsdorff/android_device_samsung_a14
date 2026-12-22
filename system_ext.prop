@@ -1,0 +1,9 @@
+# MistOS About phone specs for the Galaxy A14 4G (SM-A145F)
+ro.mist.device.name=Galaxy A14
+ro.mist.soc=Exynos 850
+ro.mist.platform=S5E3830
+ro.mist.screen=6.6 PLS LCD
+ro.mist.display=1080x2408 60Hz
+ro.mist.battery=5000mAh
+ro.mist.camera=50MP+5MP+2MP
+ro.mist.front=13MP
